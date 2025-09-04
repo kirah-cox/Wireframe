@@ -1,0 +1,73 @@
+
+.full-website{
+    background-color: cornflowerblue;
+}
+
+.header{
+    background-color: aliceblue;
+    display: flex;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.title{
+    display: flex;
+    justify-content: flex-start;
+    margin-right: 100rem;
+    margin-left: 1rem;
+    font-size: x-large;
+}
+
+.account{
+    display:flex;
+    justify-content: flex-end;
+}
+
+.menu{
+    background-color :aliceblue;
+    display: flex;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.first-section{
+    display: flex;
+    background-color: aliceblue;
+    justify-content: space-around;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.featured-image{
+    border: 2px dashed black;
+    min-width: 10rem;
+}
+
+.second-section{
+    background-color: aliceblue;
+    display: flex;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    justify-content:space-evenly;
+}
+
+.first-box-in-second-section{
+    border: 2px solid black;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    padding-left: 20rem;
+    padding-right: 20rem;
+}
+
+.last-two-boxes-in-second-section{
+    display: flex;
+    flex-direction: column;
+}
+
+.last-two-boxes-in-second-section div{
+    border: 2px solid black;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    padding-left: 20rem;
+    padding-right: 20rem;
+}
